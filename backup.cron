@@ -1,0 +1,1 @@
+0 3 * * * /bin/bash /home/lolita/bash-homework/1.sh /var/log 100 lolita
